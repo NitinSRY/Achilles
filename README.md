@@ -165,5 +165,5 @@ This project is currently a concept/prototype. Add a `LICENSE` file (MIT/Apache 
 ## 🔗 Links
 
 - 📎 Pitch Deck: `/docs/Achilles_Pitch_Deck_v1.pdf`
-- 🌐 Product Demo / Waitlist: _add link once live_
+- 🌐 Product Demo / Waitlist: https://achilles-mind-browser.lovable.app/
 - 📬 Contact: _add team email or LinkedIn_
